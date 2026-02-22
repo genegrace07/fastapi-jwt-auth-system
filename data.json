@@ -1,0 +1,50 @@
+[
+    {
+        "id": 0,
+        "username": "luffy",
+        "password": "$5$rounds=535000$FAy0Pk5Ud9xT6yKR$CXza0djn2yWL/gEezLydY/j/4NcQEK0xLzeIFOuLtzA",
+        "role": "user"
+    },
+    {
+        "id": 1,
+        "username": "zoro",
+        "password": "$5$rounds=535000$FDmzFBjJLzkqSkoG$P/L95GNjTtGjJVG1vFtEu7fgmnwiuyRCl4gSMmgGth3",
+        "role": "user"
+    },
+    {
+        "id": 2,
+        "username": "sanji",
+        "password": "$5$rounds=535000$9sO4kNCQLdSftN2Z$jtzlHCBoVHuihvny9em0QI4I92vRyoDdLwAB9yUsPV4",
+        "role": "user"
+    },
+    {
+        "id": 3,
+        "username": "admin",
+        "password": "$5$rounds=535000$bxWvcOzgbdYZB6jL$eN0wWI3hfUC8GH2FBYA5wWgAguqE5eOP5RNRlqrHuH7",
+        "role": "admin"
+    },
+    {
+        "id": 4,
+        "username": "jinbei",
+        "password": "$5$rounds=535000$U.8Dyj/1vN1CYJC3$3FLl1ADedR24JkSGeIps5/w6ToCk7j.uOEuKLjI7R79",
+        "role": "user"
+    },
+    {
+        "id": 5,
+        "username": "brook",
+        "password": "$5$rounds=535000$rY5Y4Q.YmtfM28qr$tPqk0CF90FV01eH6y2h9/hHERrdxK6MDylbvFjyM9VA",
+        "role": "user"
+    },
+    {
+        "id": 6,
+        "username": "luffy3",
+        "password": "$5$rounds=535000$UUk29V4f0IAtYzte$0CrI8rlrbT..wDTXzbrA.WXvJx//JJYvqLtlkwMEjY1",
+        "role": "user"
+    },
+    {
+        "id": 7,
+        "username": "shanks",
+        "password": "$5$rounds=535000$nxtpbVU8ZNcFLRuJ$lbXuujNh8csVHaiiDaeKTOx99g5J1xCeu1aUAhbGEg2",
+        "role": "user"
+    }
+]
