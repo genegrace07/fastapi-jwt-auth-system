@@ -1,21 +1,9 @@
 [
     {
-        "id": 0,
-        "username": "luffy",
-        "password": "$5$rounds=535000$FAy0Pk5Ud9xT6yKR$CXza0djn2yWL/gEezLydY/j/4NcQEK0xLzeIFOuLtzA",
-        "role": "user"
-    },
-    {
-        "id": 1,
-        "username": "zoro",
-        "password": "$5$rounds=535000$FDmzFBjJLzkqSkoG$P/L95GNjTtGjJVG1vFtEu7fgmnwiuyRCl4gSMmgGth3",
-        "role": "user"
-    },
-    {
         "id": 2,
-        "username": "sanji",
-        "password": "$5$rounds=535000$9sO4kNCQLdSftN2Z$jtzlHCBoVHuihvny9em0QI4I92vRyoDdLwAB9yUsPV4",
-        "role": "user"
+        "username": "loki",
+        "password": "$5$rounds=535000$uYbURQYcrCrjeiwQ$2C.c6iFaaueG8eN0iLmrROH1lBffbrgR1ulB.JMBN5A",
+        "role": "admin"
     },
     {
         "id": 3,
@@ -46,5 +34,35 @@
         "username": "shanks",
         "password": "$5$rounds=535000$nxtpbVU8ZNcFLRuJ$lbXuujNh8csVHaiiDaeKTOx99g5J1xCeu1aUAhbGEg2",
         "role": "user"
+    },
+    {
+        "id": 8,
+        "username": "chopper",
+        "password": "$5$rounds=535000$QgO7a.wWBqAJTc3z$uBCdbyK.qoyBsZ9Tq42eD0UgA1GoV5ePuqXBlG0lXp6",
+        "role": "user"
+    },
+    {
+        "id": 12,
+        "username": "kid",
+        "password": "$5$rounds=535000$57DluOkcGgnb4rS0$TBTUiLt5i89fvwTu9nfwYOIKXuUJ4ooVbjGxYG0lia8",
+        "role": "user"
+    },
+    {
+        "id": 13,
+        "username": "law",
+        "password": "$5$rounds=535000$brl9MVVTUXMYiyDc$0W2IpkZgICikVJVrstvKngHDpiFb0jWvv6/xSO1kiCB",
+        "role": "admin"
+    },
+    {
+        "id": 14,
+        "username": "kid",
+        "password": "$5$rounds=535000$7J5e/7ylB.Vk8exf$qbTcqi6pLICTQdjW898eiHef6ej.r7SKpn4Dwybglp.",
+        "role": "user"
+    },
+    {
+        "id": 15,
+        "username": "string",
+        "password": "$5$rounds=535000$7ZrEq5TyEm.NDygK$28dxyX.OGO.tYzAWamhzYCdblzqy4hzWuE9OMPKnsX9",
+        "role": "string"
     }
 ]
